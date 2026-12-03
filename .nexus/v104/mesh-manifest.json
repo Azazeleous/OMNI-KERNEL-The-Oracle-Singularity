@@ -1,0 +1,40 @@
+{
+  "repository": "Azazeleous/OMNI-KERNEL-The-Oracle-Singularity",
+  "component_id": "omni.kernel.execution",
+  "role": "runtime-and-adapter-host",
+  "mesh_required": true,
+  "adapter_entrypoint": "omni_nexus.adapters:register",
+  "contract": {
+    "id": "nexus.mesh.contract",
+    "version": "104.0.0",
+    "handshake": "nexus.mesh.handshake.v1",
+    "repository": "Azazeleous/CRYPTIC",
+    "ref": "nexus/v104-dependency-mesh",
+    "path": "contracts/nexus-mesh-v104.json"
+  },
+  "dependencies": [
+    "machackabook/NEXUS",
+    "Azazeleous/CRYPTIC"
+  ],
+  "required_capabilities": [
+    "runtime.supervision",
+    "adapter-isolation",
+    "capability-negotiation",
+    "health-observability"
+  ],
+  "external_dependencies": [],
+  "fault_policy": {
+    "isolate_unhealthy_dependency": true,
+    "preserve_last_known_good": true,
+    "circuit_breaker": true,
+    "exponential_backoff": true,
+    "jitter": true,
+    "no_silent_fallback": true
+  },
+  "promotion_gates": [
+    "observe",
+    "propose",
+    "validate",
+    "promote"
+  ]
+}
