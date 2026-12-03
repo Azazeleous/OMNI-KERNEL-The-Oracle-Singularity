@@ -1,0 +1,63 @@
+{
+  "schema": "cryptic.omni-kernel.source-catalog.v1",
+  "title": "CRYPTIC",
+  "status": "review_branch_catalog",
+  "sources": [
+    {
+      "capability": "universal_mining",
+      "repository": "Azazeleous/CRYPTIC",
+      "pull_request": 54,
+      "path": "src/mining/universal.py",
+      "evidence": "review_branch"
+    },
+    {
+      "capability": "riemannian_geometry",
+      "repository": "Azazeleous/CRYPTIC",
+      "pull_request": 55,
+      "path": "src/geometry/riemannian.py",
+      "evidence": "review_branch"
+    },
+    {
+      "capability": "deterministic_hash_grid",
+      "repository": "Azazeleous/CRYPTIC",
+      "pull_request": 55,
+      "path": "src/geometry/hash_grid.py",
+      "evidence": "review_branch"
+    },
+    {
+      "capability": "operator_dashboard",
+      "repository": "machackabook/Cryptic",
+      "pull_request": 33,
+      "path": "modules/geometry.js",
+      "evidence": "review_branch_actions_unresolved"
+    },
+    {
+      "capability": "adam_admission",
+      "repository": "machackabook/Project-NexusCryptic",
+      "pull_request": 11,
+      "path": "ADAM_CORE/UNIVERSAL_MINING_INTEGRATION.md",
+      "evidence": "review_branch"
+    },
+    {
+      "capability": "receipt_schema",
+      "repository": "machackabook/NEXUS-SENTINEL-LEDGER",
+      "pull_request": 3,
+      "path": "schemas/cryptic.universal-mining-receipt.v1.schema.json",
+      "evidence": "review_branch"
+    },
+    {
+      "capability": "factory_scheduling",
+      "repository": "machackabook/Gaia-The-Nexus-Generation",
+      "pull_request": 10,
+      "path": "factory/cryptic-universal-mining-v1.json",
+      "evidence": "review_branch"
+    }
+  ],
+  "policy": {
+    "no_delete": true,
+    "no_overwrite": true,
+    "preserve_duplicate_observations": true,
+    "read_only_asset_discovery": true,
+    "require_adam_validation": true
+  }
+}
