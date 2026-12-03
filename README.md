@@ -25,3 +25,8 @@ Gaia's Azazel: The Nexus Generation
 
 [Observed routes, component prerequisites and verification limits](docs/audio_mixture_v5.0.4.md) · [Complete diagnostic + Abracadabra/OmniAudio/SSH launcher v5.0.4](tools/GAIA_AUDIO_MIXTURE_v5.0.4.sh) · [Diagnostic alone](tools/GAIA_AUDIO_DIAG_v5.0.4.sh).
 
+
+
+## CRYPTIC Mathematical and Mining Core
+
+The source catalog now maps the universal mining engine, Riemannian field model, deterministic spatial hash, browser visualization, ADAM admission, Sentinel receipts, and Gaia factory integration to their owning repositories and current review evidence. See `docs/CRYPTIC_MATHEMATICAL_CORE_V1.md` and `catalog/CRYPTIC_MATHEMATICAL_CORE_V1.json`.
