@@ -1,56 +1,71 @@
 {
   "schema": "cryptic.omni-kernel.source-catalog.v1",
   "title": "CRYPTIC",
-  "status": "review_branch_catalog",
+  "status": "merged_source_catalog",
   "sources": [
     {
       "capability": "universal_mining",
       "repository": "Azazeleous/CRYPTIC",
       "pull_request": 54,
+      "merge_commit": "5bec11b6612a893e04006b10641a60d6e8f82c9a",
       "path": "src/mining/universal.py",
-      "evidence": "review_branch"
+      "evidence": "merged"
     },
     {
       "capability": "riemannian_geometry",
       "repository": "Azazeleous/CRYPTIC",
       "pull_request": 55,
+      "merge_commit": "f4ea982d0cfa77267bf89ca333080142e8078ebe",
       "path": "src/geometry/riemannian.py",
-      "evidence": "review_branch"
+      "evidence": "merged"
     },
     {
       "capability": "deterministic_hash_grid",
       "repository": "Azazeleous/CRYPTIC",
       "pull_request": 55,
+      "merge_commit": "f4ea982d0cfa77267bf89ca333080142e8078ebe",
       "path": "src/geometry/hash_grid.py",
-      "evidence": "review_branch"
+      "evidence": "merged"
     },
     {
       "capability": "operator_dashboard",
       "repository": "machackabook/Cryptic",
       "pull_request": 33,
+      "merge_commit": "9964a1e829adf0d09e840a6ae6865908b2ab9c0d",
       "path": "modules/geometry.js",
-      "evidence": "review_branch_actions_unresolved"
+      "evidence": "merged"
+    },
+    {
+      "capability": "universal_mining_dashboard",
+      "repository": "machackabook/Cryptic",
+      "pull_request": 33,
+      "merge_commit": "9964a1e829adf0d09e840a6ae6865908b2ab9c0d",
+      "path": "modules/mining.js",
+      "evidence": "merged"
     },
     {
       "capability": "adam_admission",
       "repository": "machackabook/Project-NexusCryptic",
       "pull_request": 11,
+      "merge_commit": "044fe57ff0b09338eb4e9591725418743e284501",
       "path": "ADAM_CORE/UNIVERSAL_MINING_INTEGRATION.md",
-      "evidence": "review_branch"
+      "evidence": "merged"
     },
     {
       "capability": "receipt_schema",
       "repository": "machackabook/NEXUS-SENTINEL-LEDGER",
       "pull_request": 3,
+      "merge_commit": "ff605798647f12c9ac6dfbd205bae09576d87551",
       "path": "schemas/cryptic.universal-mining-receipt.v1.schema.json",
-      "evidence": "review_branch"
+      "evidence": "merged"
     },
     {
       "capability": "factory_scheduling",
       "repository": "machackabook/Gaia-The-Nexus-Generation",
       "pull_request": 10,
+      "merge_commit": "08f0f2b4f304d691388612e5e736dfcce141eab8",
       "path": "factory/cryptic-universal-mining-v1.json",
-      "evidence": "review_branch"
+      "evidence": "merged"
     }
   ],
   "policy": {
